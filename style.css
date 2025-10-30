@@ -1,0 +1,166 @@
+/* ====== Base ====== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #e9edf2; /* fundo neutro */
+  color: #1f2933;       /* texto principal */
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ====== Cabeçalho ====== */
+header {
+  background: linear-gradient(135deg, #0f172a 0%, #1d3557 60%, #457b9d 100%);
+  color: #fff;
+  padding: 20px 30px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.6rem;
+  letter-spacing: 0.04em;
+}
+
+header p {
+  margin-top: 6px;
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+/* ====== Conteúdo principal ====== */
+main {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  padding: 30px 15px 40px;
+}
+
+/* ====== Card da calculadora ====== */
+.card {
+  background: #fff;
+  width: min(520px, 100%);
+  border-radius: 18px;
+  padding: 24px 26px 28px;
+  box-shadow: 0 14px 35px rgba(15, 23, 42, 0.12);
+  border: 1px solid rgba(15, 23, 42, 0.05);
+}
+
+.card h2 {
+  margin-top: 0;
+  margin-bottom: 14px;
+  font-size: 1.2rem;
+  color: #102a43;
+}
+
+.card small {
+  display: block;
+  margin-bottom: 15px;
+  color: #52616b;
+  font-size: 0.8rem;
+}
+
+/* ====== Labels e Inputs ====== */
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 600;
+  color: #243b53;
+}
+
+input {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 14px;
+  border-radius: 10px;
+  border: 1px solid #cbd2d9;
+  font-size: 0.95rem;
+  transition: all 0.15s ease-in-out;
+  background: #f7fafc;
+}
+
+input:focus {
+  outline: none;
+  border-color: #457b9d;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(69, 123, 157, 0.12);
+}
+
+/* ====== Botão ====== */
+button {
+  width: 100%;
+  background: linear-gradient(145deg, #1d3557 0%, #457b9d 60%, #a8dadc 110%);
+  border: none;
+  color: #fff;
+  padding: 11px 16px;
+  border-radius: 999px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.08s ease-in, box-shadow 0.08s ease-in;
+  margin-top: 4px;
+}
+
+button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 16px rgba(69, 123, 157, 0.18);
+}
+
+button:active {
+  transform: translateY(0px);
+  box-shadow: none;
+}
+
+/* ====== Resultado ====== */
+#resultado {
+  margin-top: 18px;
+  background: #f1f5f9;
+  border-left: 4px solid #1d3557;
+  padding: 12px 14px;
+  border-radius: 10px;
+  font-weight: 600;
+  color: #102a43;
+  word-break: break-word;
+}
+
+/* ====== Rodapé leve ====== */
+footer {
+  text-align: center;
+  font-size: 0.75rem;
+  color: #94a3b8;
+  padding: 10px 0 14px;
+}
+
+/* ====== Responsivo ====== */
+@media (max-width: 540px) {
+  header {
+    padding: 15px 10px;
+  }
+
+  .card {
+    padding: 20px 16px 22px;
+  }
+}
+select {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 14px;
+  border-radius: 10px;
+  border: 1px solid #cbd2d9;
+  font-size: 0.95rem;
+  background: #f7fafc;
+}
+
+select:focus {
+  outline: none;
+  border-color: #457b9d;
+  background: #fff;
+  box-shadow: 0 0 0 3px rgba(69, 123, 157, 0.12);
+}

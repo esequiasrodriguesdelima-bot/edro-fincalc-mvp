@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>EDRO | FinCalc™ — Série Uniforme</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>EDRO | FinCalc™</h1>
+    <p>Calculadora de Série Uniforme de Capitais (MVP)</p>
+  </header>
+
+  <main>
+    <section class="card">
+      <h2>Selecionar operação</h2>
+      <small>Escolha o que deseja calcular e preencha os campos abaixo.</small>
+
+      <!-- SELECT DE OPERAÇÃO -->
+      <label for="operacao">O que você quer calcular?</label>
+      <select id="operacao">
+        <option value="A">Parcela uniforme (A) a partir de P, i, n</option>
+        <option value="P">Valor presente (P) a partir de A, i, n</option>
+        <option value="F">Valor futuro (F) a partir de A, i, n</option>
+      </select>
+
+      <!-- CAMPOS DINÂMICOS -->
+      <div id="campo-P" class="campo">
+        <label for="P">Valor Presente (P)</label>
+        <input id="P" type="number" step="0.01" placeholder="Ex.: 10000" />
+      </div>
+
+      <div id="campo-A" class="campo" style="display:none;">
+        <label for="A">Parcela Uniforme (A)</label>
+        <input id="A" type="number" step="0.01" placeholder="Ex.: 950" />
+      </div>
+
+      <label for="i">Taxa por período (i) [%]</label>
+      <input id="i" type="number" step="0.0001" placeholder="Ex.: 1 para 1%" />
+
+      <label for="n">Número de períodos (n)</label>
+      <input id="n" type="number" step="1" placeholder="Ex.: 12" />
+
+      <button id="btnCalcular" type="button">Calcular</button>
+
+      <div id="resultado"></div>
+    </section>
+  </main>
+
+  <footer>
+    EDRO — Excelência Organizacional
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
